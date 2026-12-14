@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forgot Password — Coastline Rentals, Malvan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B45',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#1E4B57',
+        'primary-tint': '#E8F0F0',
+        'secondary': '#247C78',
+        'on-secondary': '#FFFFFF',
+        'tertiary': '#E9A23B',
+        'on-tertiary': '#202B30',
+        'surface': '#F5F6F2',
+        'on-surface': '#202B30',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#202B30',
+        'surface-secondary': '#EEF1ED',
+        'on-surface-secondary': '#202B30',
+        'on-surface-muted': '#566369',
+        'border-subtle': '#E1E6E3',
+        'outline': '#E1E6E3',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-mobile': '20px',
+        'page-desktop': '80px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.7px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col justify-between selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-surface-card border-b border-border-subtle">
+    <div class="max-w-[1440px] mx-auto px-page-mobile md:px-gutter-xl lg:px-page-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded">
+        <span class="w-9 h-9 bg-primary text-on-primary rounded flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-on-primary" aria-hidden="true">directions_car</span>
+        </span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tracking-tight">Coastline Rentals</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-md lg:gap-gutter-xl">
+        <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary whitespace-nowrap">Home</a>
+        <a href="../coastline-explore-desktop/ExploreBikesDesktop.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary whitespace-nowrap">Explore Vehicles</a>
+        <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html#how-it-works" class="font-label text-label-lg text-on-surface-muted hover:text-primary whitespace-nowrap">How It Works</a>
+        <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html#contact" class="font-label text-label-lg text-on-surface-muted hover:text-primary whitespace-nowrap">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md shrink-0">
+        <a href="../coastline-login-desktop/CustomerLoginDesktop.html" class="inline-flex items-center justify-center whitespace-nowrap shrink-0 bg-surface border border-border-subtle hover:border-secondary text-on-surface font-label px-gutter-md py-2.5 rounded">
+          <span class="text-label-lg">Back to Login</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-section-sm flex items-center">
+    <div class="max-w-[1440px] mx-auto px-page-mobile md:px-gutter-xl lg:px-page-desktop w-full">
+      <div class="max-w-lg mx-auto bg-surface-card border border-border-subtle rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+
+        <div class="flex items-center justify-between gap-2 pb-gutter-md border-b border-border-subtle">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 bg-primary text-on-primary rounded flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-on-primary text-lg" aria-hidden="true">directions_car</span>
+            </span>
+            <span class="font-headline text-headline-sm text-on-surface">Coastline Rentals</span>
+          </div>
+          <span class="px-2.5 py-1 bg-surface border border-border-subtle rounded-full font-label text-label-sm text-secondary">Account Recovery</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Forgot Password</h1>
+          <p class="font-body text-body-md text-on-surface-muted">
+            Enter your registered email address or +91 mobile number. We will send a password reset link or one-time verification code (OTP) right away.
+          </p>
+        </div>
+
+        <!-- Success Confirmation Banner -->
+        <div id="recovery-sent-banner" hidden role="status" class="bg-primary-tint border border-secondary rounded p-gutter-md flex items-start gap-3">
+          <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">mark_email_read</span>
+          <div>
+            <span class="font-label text-label-md text-primary block">Recovery Instructions Sent</span>
+            <p class="font-body text-body-sm text-on-surface-muted">We sent a recovery link / 6-digit OTP to <strong id="sent-target" class="text-on-surface">rahul.patil@example.com</strong>.</p>
+          </div>
+        </div>
+
+        <!-- Error Banner -->
+        <div id="recovery-err-banner" hidden role="alert" class="bg-surface border border-error rounded p-gutter-md flex items-start gap-3">
+          <span class="material-symbols-outlined text-error shrink-0" aria-hidden="true">error</span>
+          <p class="font-body text-body-sm text-error">Please enter a valid registered email address or mobile number.</p>
+        </div>
+
+        <form id="forgot-form" class="flex flex-col gap-gutter-md" novalidate>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm uppercase text-on-surface-muted">Registered Email or Mobile Number <span class="text-error">*</span></span>
+            <input id="recovery-input" type="text" required value="rahul.patil@example.com" placeholder="e.g. rahul@example.com or +91 98234 56789" class="w-full h-11 bg-surface border border-border-subtle rounded px-3.5 font-body text-body-md text-on-surface focus:outline-none focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary">
+          </label>
+
+          <button type="submit" class="w-full h-12 inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg rounded transition-colors">
+            <span class="material-symbols-outlined text-on-primary" aria-hidden="true">send</span>
+            <span>Send Recovery Link / Send OTP</span>
+          </button>
+        </form>
+
+        <div class="bg-surface border border-border-subtle rounded p-gutter-md flex flex-col gap-1 font-body text-body-sm text-on-surface-muted">
+          <span class="font-label text-label-sm uppercase text-on-surface">Need Help?</span>
+          <p>If you no longer have access to your registered email or phone, call our Malvan desk at <span class="text-on-surface font-medium tabular-nums">+91 98234 56789</span>.</p>
+        </div>
+
+        <div class="pt-gutter-sm border-t border-border-subtle flex items-center justify-between">
+          <a href="../coastline-login-desktop/CustomerLoginDesktop.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-primary underline">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_back</span>
+            <span>Back to Login</span>
+          </a>
+          <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html" class="font-label text-label-sm text-on-surface-muted hover:text-primary">Return to Homepage</a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-surface-card border-t border-border-subtle py-gutter-xl">
+    <div class="max-w-[1440px] mx-auto px-page-mobile md:px-gutter-xl lg:px-page-desktop flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <span class="font-body text-body-sm text-on-surface-muted">© 2026 Coastline Rentals, Malvan, Maharashtra.</span>
+      <span class="font-body text-body-sm text-on-surface-muted">+91 98234 56789 • rides@coastlinerentals.in</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById('forgot-form');
+      const input = document.getElementById('recovery-input');
+      const sent = document.getElementById('recovery-sent-banner');
+      const err = document.getElementById('recovery-err-banner');
+      const target = document.getElementById('sent-target');
+      form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const val = input.value.trim();
+        if (!val) {
+          sent.setAttribute('hidden', '');
+          err.removeAttribute('hidden');
+          return;
+        }
+        err.setAttribute('hidden', '');
+        target.textContent = val;
+        sent.removeAttribute('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

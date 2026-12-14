@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — Coastline Rentals, Malvan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B45',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#1E4B57',
+        'primary-tint': '#E8F0F0',
+        'secondary': '#247C78',
+        'on-secondary': '#FFFFFF',
+        'tertiary': '#E9A23B',
+        'on-tertiary': '#202B30',
+        'surface': '#F5F6F2',
+        'on-surface': '#202B30',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#202B30',
+        'surface-secondary': '#EEF1ED',
+        'on-surface-secondary': '#202B30',
+        'on-surface-muted': '#566369',
+        'border-subtle': '#E1E6E3',
+        'outline': '#E1E6E3',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-mobile': '20px',
+        'page-desktop': '80px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.7px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col justify-between selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-surface-card border-b border-border-subtle">
+    <div class="max-w-[1440px] mx-auto px-page-mobile md:px-gutter-xl lg:px-page-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded">
+        <span class="w-9 h-9 bg-primary text-on-primary rounded flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-on-primary" aria-hidden="true">directions_car</span>
+        </span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tracking-tight">Coastline Rentals</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-md lg:gap-gutter-xl">
+        <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted hover:text-primary whitespace-nowrap">Home</a>
+        <a href="../coastline-explore-desktop/ExploreBikesDesktop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted hover:text-primary whitespace-nowrap">Explore Vehicles</a>
+        <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html#how-it-works" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted hover:text-primary whitespace-nowrap">How It Works</a>
+        <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-muted hover:text-primary whitespace-nowrap">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md shrink-0">
+        <a href="../coastline-login-desktop/CustomerLoginDesktop.html" class="inline-flex items-center justify-center whitespace-nowrap shrink-0 bg-surface border border-border-subtle hover:border-secondary text-on-surface font-label px-gutter-md py-2.5 rounded">
+          <span data-design-text-token="label-lg" class="text-label-lg">Login</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-section-sm">
+    <div class="max-w-[1440px] mx-auto px-page-mobile md:px-gutter-xl lg:px-page-desktop">
+      <div class="max-w-2xl mx-auto bg-surface-card border border-border-subtle rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+
+        <div class="flex items-center justify-between gap-2 pb-gutter-md border-b border-border-subtle">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 bg-primary text-on-primary rounded flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-on-primary text-lg" aria-hidden="true">directions_car</span>
+            </span>
+            <span class="font-headline text-headline-sm text-on-surface">Coastline Rentals</span>
+          </div>
+          <button id="reg-err-toggle" type="button" class="px-3 py-1.5 bg-surface border border-border-subtle hover:border-secondary rounded font-label text-label-sm text-on-surface-muted">
+            Preview Validation Error
+          </button>
+        </div>
+
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Create Account</h1>
+          <p class="font-body text-body-md text-on-surface-muted mt-1">
+            Set up your Coastline Rentals account in under a minute to submit and track two-wheeler or four-wheeler bookings in Malvan.
+          </p>
+        </div>
+
+        <div id="reg-error-banner" hidden role="alert" class="bg-surface border border-error rounded p-gutter-md flex items-start gap-3">
+          <span class="material-symbols-outlined text-error shrink-0" aria-hidden="true">error</span>
+          <div>
+            <span class="font-label text-label-md text-error block">Please review the highlighted fields</span>
+            <p class="font-body text-body-sm text-on-surface-muted">Passwords must match and you must accept the rental terms to proceed.</p>
+          </div>
+        </div>
+
+        <form id="register-form" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md" novalidate>
+          <label class="flex flex-col gap-1.5 md:col-span-2">
+            <span class="font-label text-label-sm uppercase text-on-surface-muted">Full Name <span class="text-error">*</span></span>
+            <input id="reg-name" type="text" required value="Rahul Patil" placeholder="e.g. Rahul Patil" class="w-full h-11 bg-surface border border-border-subtle rounded px-3.5 font-body text-body-md text-on-surface focus:outline-none focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm uppercase text-on-surface-muted">Mobile Number <span class="text-error">*</span></span>
+            <div class="flex items-center">
+              <span class="h-11 px-3 bg-surface-secondary border border-r-0 border-border-subtle rounded-l flex items-center font-label text-label-md text-on-surface tabular-nums">+91</span>
+              <input id="reg-phone" type="tel" required value="98234 56789" placeholder="98234 56789" class="w-full h-11 bg-surface border border-border-subtle rounded-r px-3.5 font-body text-body-md text-on-surface tabular-nums focus:outline-none focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary">
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm uppercase text-on-surface-muted">Email Address <span class="text-error">*</span></span>
+            <input id="reg-email" type="email" required value="rahul.patil@example.com" placeholder="rahul@example.com" class="w-full h-11 bg-surface border border-border-subtle rounded px-3.5 font-body text-body-md text-on-surface focus:outline-none focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm uppercase text-on-surface-muted">Password <span class="text-error">*</span></span>
+            <input id="reg-pw" type="password" required value="CoastalRide2026" placeholder="Minimum 8 characters" class="w-full h-11 bg-surface border border-border-subtle rounded px-3.5 font-body text-body-md text-on-surface focus:outline-none focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm uppercase text-on-surface-muted">Confirm Password <span class="text-error">*</span></span>
+            <input id="reg-cpw" type="password" required value="CoastalRide2026" placeholder="Re-enter password" class="w-full h-11 bg-surface border border-border-subtle rounded px-3.5 font-body text-body-md text-on-surface focus:outline-none focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary">
+            <span id="reg-pw-mismatch" hidden class="font-body text-body-sm text-error">Passwords do not match.</span>
+          </label>
+
+          <label class="md:col-span-2 flex items-center gap-3 p-gutter-md bg-surface border border-border-subtle rounded cursor-pointer mt-1">
+            <input id="reg-terms" type="checkbox" required checked class="rounded text-primary focus:ring-secondary border-border-subtle h-4 w-4">
+            <span class="font-body text-body-sm text-on-surface">
+              I accept Coastline Rentals&#39; <a href="../coastline-details-desktop/Classic350DetailsDesktop.html" class="text-primary underline font-medium">Terms and Conditions</a> and privacy policy.
+            </span>
+          </label>
+
+          <div class="md:col-span-2 pt-1">
+            <button type="submit" class="w-full h-12 inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg rounded transition-colors">
+              <span>Create Account &amp; Proceed to Booking</span>
+              <span class="material-symbols-outlined text-on-primary" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="pt-gutter-md border-t border-border-subtle flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-on-surface-muted">
+            Already have an account?
+            <a href="../coastline-login-desktop/CustomerLoginDesktop.html" class="font-label text-label-md text-primary underline ml-1">Login</a>
+          </p>
+          <a href="../coastline-homepage-desktop/CoastlineRentalsDesktop.html" class="font-label text-label-sm text-on-surface-muted hover:text-primary">
+            Return to Homepage
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-surface-card border-t border-border-subtle py-gutter-xl">
+    <div class="max-w-[1440px] mx-auto px-page-mobile md:px-gutter-xl lg:px-page-desktop flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <span class="font-body text-body-sm text-on-surface-muted">© 2026 Coastline Rentals, Malvan, Maharashtra.</span>
+      <span class="font-body text-body-sm text-on-surface-muted">+91 98234 56789 • rides@coastlinerentals.in</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const errBanner = document.getElementById('reg-error-banner');
+      const mismatch = document.getElementById('reg-pw-mismatch');
+      document.getElementById('reg-err-toggle')?.addEventListener('click', () => {
+        if (errBanner.hasAttribute('hidden')) {
+          errBanner.removeAttribute('hidden');
+          mismatch.removeAttribute('hidden');
+        } else {
+          errBanner.setAttribute('hidden', '');
+          mismatch.setAttribute('hidden', '');
+        }
+      });
+
+      document.getElementById('register-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const pw = document.getElementById('reg-pw').value;
+        const cpw = document.getElementById('reg-cpw').value;
+        const terms = document.getElementById('reg-terms').checked;
+        if (pw !== cpw || !terms) {
+          errBanner.removeAttribute('hidden');
+          if (pw !== cpw) mismatch.removeAttribute('hidden');
+          return;
+        }
+        window.location.href = '../coastline-booking-desktop/BookingRequestDesktop.html';
+      });
+    })();
+  </script>
+
+
+</body></html>
